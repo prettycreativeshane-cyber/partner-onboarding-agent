@@ -1,0 +1,12 @@
+{
+  "partner_id":"fictional-partner",
+  "permissions":[
+    {"permission_id":"brief-read","state":"approved","scope":"Read synthetic briefing document","evidence_ref":"synthetic-approval"},
+    {"permission_id":"provider-connect","state":"pending","scope":"Connect fictional provider","evidence_ref":""}
+  ],
+  "milestones":[
+    {"milestone_id":"scope","description":"Confirm scope of work","owner":"operator-a","requires":[],"required_permissions":["brief-read"],"status":"complete","evidence_ref":"synthetic-scope-receipt"},
+    {"milestone_id":"integration","description":"Confirm integration readiness","owner":"operator-b","requires":["scope"],"required_permissions":["provider-connect"],"status":"pending","evidence_ref":""},
+    {"milestone_id":"handoff","description":"Review handoff checklist","owner":"operator-a","requires":["scope"],"required_permissions":[],"status":"pending","evidence_ref":""}
+  ]
+}

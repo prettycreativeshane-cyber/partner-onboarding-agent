@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" role="img" aria-label="Partner Onboarding — Clarity before access and promises.">
+<defs><pattern id="grid" width="46" height="46" patternUnits="userSpaceOnUse"><path d="M46 0H0V46" stroke="#738496" stroke-opacity=".08" fill="none"/></pattern></defs>
+<rect width="1200" height="330" rx="12" fill="#0b1016"/><rect width="1200" height="330" rx="12" fill="url(#grid)"/>
+<path d="M44 38h84M44 38v45M1156 292h-84m84 0v-45" stroke="#e7a5b8" stroke-width="3" fill="none"/>
+<text x="72" y="85" font-family="ui-monospace,monospace" font-size="17" letter-spacing="4" fill="#8b9dab">SLEEPY HOLLOW / OPEN TOOLS / 16</text>
+<text x="72" y="159" font-family="Arial,sans-serif" font-size="58" font-weight="700" letter-spacing="-1.5" fill="#f7f8fa">Partner Onboarding</text>
+<text x="75" y="210" font-family="Arial,sans-serif" font-size="24" fill="#aab8c5">Clarity before access and promises.</text>
+<path d="M73 248h695" stroke="#334652"/><text x="74" y="281" font-family="ui-monospace,monospace" font-size="16" letter-spacing="2" fill="#e7a5b8">OWN YOUR WORK. BREAK THE LOCK-IN.</text>
+<circle cx="982" cy="165" r="122" fill="none" stroke="#44606d" stroke-opacity=".45"/><circle cx="982" cy="165" r="106" fill="none" stroke="#e7a5b8" stroke-opacity=".22" stroke-dasharray="3 9"/>
+<path d="M906 116h60v43h-60z M990 177h60v43h-60z M966 137h54v22 M1020 159l-11-12m11 12 11-12 M936 159v40h54" stroke="#e7a5b8" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="1085" cy="231" r="5" fill="#e7a5b8"/>
+</svg>

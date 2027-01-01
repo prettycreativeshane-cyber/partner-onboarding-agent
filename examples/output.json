@@ -1,0 +1,30 @@
+{
+  "partner_id": "fictional-partner",
+  "milestones": [
+    {
+      "milestone_id": "scope",
+      "owner": "operator-a",
+      "state": "evidenced_complete",
+      "reasons": [],
+      "evidence_ref": "synthetic-scope-receipt"
+    },
+    {
+      "milestone_id": "integration",
+      "owner": "operator-b",
+      "state": "blocked",
+      "reasons": [
+        "permission_not_evidenced:provider-connect"
+      ],
+      "evidence_ref": null
+    },
+    {
+      "milestone_id": "handoff",
+      "owner": "operator-a",
+      "state": "ready_for_review",
+      "reasons": [],
+      "evidence_ref": null
+    }
+  ],
+  "activation_authorized": false,
+  "external_actions": 0
+}
